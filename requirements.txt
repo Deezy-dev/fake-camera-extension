@@ -1,0 +1,17 @@
+# Fake Camera Extension - Requirements for PythonAnywhere hosting
+# Python 3.8+ required for typing hints and modern sqlite3 features
+
+# Standard library only - no external dependencies required
+# All functionality implemented using built-in Python modules:
+# - sqlite3 (database with WAL mode and concurrency optimizations)
+# - http.server (web server with CORS and production hardening)
+# - json (API data handling and subscription management)
+# - uuid, secrets (secure key generation and user ID creation)
+# - datetime, threading (time management and concurrent request handling)
+# - typing, contextlib (type hints and database connection management)
+# - mimetypes, urllib.parse (file serving and URL handling)
+# - hashlib, random (security and retry mechanisms)
+
+# No external packages required - lightweight deployment ready for PythonAnywhere
+# Use production_server.py for optimized production hosting
+# Use server.py for development and testing
